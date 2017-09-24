@@ -1,10 +1,10 @@
 # Views
 ## Fetching views
-To fetch views add class 'view-btn' to your view buttons/anchors. dashboard.js can only fetch the right views if it knows where to get them, add a **data-href** attribute to the button or anchor (any other element will work) eg.
+To fetch views from the server and add it to your dashboard, add class '**view-btn**' to your view buttons/anchors. DashboardJS can only fetch the right views if it knows where to get them, add a **data-href** attribute to the button or anchor (any other element will work) eg.
 ```html
 <li class="nav-item view-btn" data-href="/view/survey">
 ```
-You can also use any class (other than view-btn) or any selector to define your view buttons. To do so set the Global option for view buttons
+You can also use any class (other than **view-btn**) or any selector to define your view buttons. To do so set the Global option for view buttons in your script.
 
 ```js
 Global.viewBtn = 'selector';
@@ -57,8 +57,8 @@ Dashboard.reload();
 // Note that this does'nt reload the whole window, just the content wrapper.
 ```
 
-## Events
-# Binding Events to elements
+# Events
+## Binding Events to elements
 Use the .bind() method of the Events object if you are not using jQuery's .on() without the above methods, your events won't fire on elements within your content wrapper.
 Bind events as shown below.
 
@@ -71,6 +71,7 @@ Events.bind('click', '.side-nav', '.nav-item.view-btn', function(e) {
     // .nav-item.view-btn  The child element that should actually fire the event
     // funtion(e){}  The callback
 });
+```
 
 **Syntax**
 ```js
