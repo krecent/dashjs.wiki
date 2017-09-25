@@ -2,12 +2,12 @@
 ## Fetching views
 To fetch views from the server and add it to your dashboard, add class '**view-btn**' to your view buttons/anchors. DashboardJS can only fetch the right views if it knows where to get them, add a **data-href** attribute to the button or anchor (any other element will work) eg.
 ```html
-<li class="nav-item view-btn" data-href="/view/survey">
+<li class="nav-item view-btn" data-href="/view/resource">
 ```
 You can also use any class (other than **view-btn**) or any selector to define your view buttons. To do so set the Global option for view buttons in your script.
 
 ```js
-Global.viewBtn = 'selector';
+Dashboard.Global.viewBtn = 'selector';
 ```
 ## Content
 You need to tell dashboard.js which wrapper element in your html should contain your fetched views. Preferably, use a div with id attribute being 'content'.
@@ -17,7 +17,7 @@ div#content
 Note that this wrapper's content will be completely replaced with the contents of fetched views, by default dashboard.js will attempt to set the view wrapper to div#content, however you can set it to anything in your js.
 eg.
 ```js
-Global.content = 'selector';
+Dashboard.Global.content = 'selector';
 ```
 Note that, you have to set the width and height of your 'content wrapper' to an appropriate size.
 
@@ -38,7 +38,7 @@ Dashboard.viewReadyStateChange(xhr);
 after your definition within your closure else you will overide the default behavior of Dashboard.getView() and your views will not show. 
 If you simply want to execute some callback or function after dashboard.js is done fetching views, do so using .afterView property of the Global object.
 ```js
-Global.afterView = function() {
+Dashboard.Global.afterView = function() {
     //Initialize an input element or something else
 };
 ```
@@ -63,7 +63,7 @@ Use the .bind() method of the Events object if you are not using jQuery's .on() 
 Bind events as shown below.
 
 ```js
-Events.bind('click', '.side-nav', '.nav-item.view-btn', function(e) {
+Dashboard.Events.bind('click', '.side-nav', '.nav-item.view-btn', function(e) {
     $(this).addClass('active').siblings().removeClass('active');
 
     // click is any event
@@ -75,7 +75,7 @@ Events.bind('click', '.side-nav', '.nav-item.view-btn', function(e) {
 
 **Syntax**
 ```js
-Events.bind(event, parentSelector, selector, function);
+Dashboard.Events.bind(event, parentSelector, selector, handler);
 ```
 Note that you can access the event.currentTarget via 'this' reference.
 
@@ -88,7 +88,7 @@ You can bind click events to elements easily with the **data-action** attribute.
 In your script define openImageUploadBox via dashboard.js's Actions object
 
 ```js
-Actions.openImageUploadBox = function(e){
+Dashboard.Actions.openImageUploadBox = function(e){
     // This function will be called when you click on button#click-me, that's it
 }
 ```
@@ -98,14 +98,14 @@ Note you can't use the following as function names **delete**, **update**, **cre
 ## Organising your event handlers
 If you want to tidy up things a little bit, organise all event handlers by attaching them to DashboardJS's Handlers object.
 ```js
-Handlers.openImageUpload = function(e){
+Dashboard.Handlers.openImageUpload = function(e){
     // some callback here
 }
 ```
 Then you can use it as shown below.
 
 ```js
-Actions.openImageUploadBox = Handlers.openImageUpload;
+Dashboard.Actions.openImageUploadBox = Handlers.openImageUpload;
 ```
 
 ***
@@ -115,8 +115,8 @@ Actions.openImageUploadBox = Handlers.openImageUpload;
 To create a resource or initiate an AJAX request which creates a resource on the server, you can call the .create() method of the Actions object.
 
 ```js
-Actions.saveCollection = function(e){
-    Actions.create(url);
+Dashboard.Actions.saveCollection = function(e){
+    Dashboard.Actions.create(url);
    // Note url is optional
 }
 ```
@@ -124,10 +124,10 @@ This works gracefully if your form is wrapped within a '.modal.active'
 Alternately, define the class for active modals/forms with Global.activeModal property.
 
 ```js
-Global.activeModal = <selector>
+Dashboard.Global.activeModal = <selector>
 
 ```
-Feel free to call Actions.create() at own convenience, DashboardJS this will look for the active form, serialise all **input**, **select** and **textarea** elements and initiate an AJAX request to the url passed to Actions.create().
+Feel free to call Dashboard.Actions.create() at own convenience, DashboardJS this will look for the active form, serialise all **input**, **select** and **textarea** elements with a name attribute and initiate a POST AJAX request to the url passed to Dashboard.Actions.create().
 Note that there can be only one active modal at a time.
 
 ***
