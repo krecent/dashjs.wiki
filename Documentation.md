@@ -27,7 +27,7 @@ Dashboard.Global.content = 'selector';
 ```
 Note that, you have to set the width and height of your 'content wrapper' to an appropriate size.
 
-## Extending get view
+## Extending getView
 Care must be taken while using this feature else you will overide the normal behavior of .getView().
 In the process of fetching and showing views, you might want to do something else like show a message or a progress bar. To do that, just extend the .getView() method of the Dashboard object.
 
@@ -44,7 +44,7 @@ Dashboard.viewReadyStateChange(xhr);
 after your definition within your closure else you will overide the default behavior of Dashboard.getView() and your views will not show. 
 If you simply want to execute some callback or function after dashboard.js is done fetching views, do so using .afterView property of the Global object.
 ```js
-Dashboard.Global.afterView = function() {
+Dashboard.config.afterView = function() {
     //Initialize an input element or something else
 };
 ```
