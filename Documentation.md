@@ -1,3 +1,9 @@
+# Initialization
+After setting your configuration you need to boot DashboardJS by initializing as below
+```js
+Dashboard.init();
+```
+
 # Views
 ## Fetching views
 To fetch views from the server and add it to your dashboard, add class '**view-anchor**' to your view buttons/anchors via the `class` attribute. DashboardJS can only fetch the right views if it knows where to get them, add a **data-href** attribute to the buttons or anchors (_any other element will work_) eg.
