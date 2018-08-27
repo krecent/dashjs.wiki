@@ -44,7 +44,7 @@ Dashboard.viewReadyStateChange(xhr);
 after your definition within your closure else you will overide the default behavior of Dashboard.getView() and your views will not show. 
 If you simply want to execute some callback or function after dashboard.js is done fetching views, do so using .afterView property of the Global object.
 ```js
-Dashboard.config.afterView = function() {
+Dashboard.getView.then = function() {
     //Initialize an input element or something else
 };
 ```
