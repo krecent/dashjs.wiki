@@ -6,14 +6,15 @@ Dashboard.init();
 
 # Views
 ## Fetching views
-To fetch views from the server and add it to your dashboard, add class '**view-anchor**' to your view buttons/anchors via the `class` attribute. DashboardJS can only fetch the right views if it knows where to get them, add a **data-href** attribute to the buttons or anchors (_any other element will work_) eg.
+To fetch views from the server and add it to your dashboard, add class `view-anchor` to your view buttons/anchors via the `class` attribute. DashboardJS can only fetch the right views to get if it knows where to get them, add a `data-href` attribute to the buttons or anchors (_any other element will work_) setting them to the absolute path to the views eg.
 ```html
-<li class="nav-item view-anchor" data-href="/view/resource">
+<li class="view-anchor" data-href="/view/books">Books</li>
+<li class="view-anchor" data-href="/view/users">Users</li>
 ```
 You can also use any class other than `view-anchor` or any selector to define your view anchors. To do this set the config option for view anchors in your script.
 
 ```js
-Dashboard.config.viewSelector = 'selector';
+Dashboard.config.viewSelector = '.side-panel ul.nav li';
 ```
 ## Content
 You need to tell dashboard.js which wrapper element in your html should contain your fetched views. Preferably, use a div with id attribute being 'content'.
