@@ -98,28 +98,6 @@ Dashboard.actions.openImageUploadBox = function(e){
 
 ***
 
-# Resources
-## Creating resources
-To create a resource or initiate an AJAX request which creates a resource on the server, you can call the .create() method of the Actions object.
-
-```js
-Dashboard.Actions.saveCollection = function(e){
-    Dashboard.Actions.create(url);
-   // Note url is optional
-}
-```
-This works gracefully if your form is wrapped within a '.modal.active'
-Alternately, define the class for active modals/forms with Global.activeModal property.
-
-```js
-Dashboard.Global.activeModal = <selector>
-
-```
-Feel free to call Dashboard.Actions.create() at own convenience, DashboardJS this will look for the active form, serialise all **input**, **select** and **textarea** elements with a name attribute and initiate a POST AJAX request to the url passed to Dashboard.Actions.create().
-Note that there can be only one active modal at a time.
-
-***
-
 # Utilities
 ## Displaying photos from file system
 Sometimes you want users to preview a photo before setting as profile picture or as display picture for an item. You can display photos from the the users file system using Utilities.showPhoto(). You may only want to do this within an event (.onchange) handler.
