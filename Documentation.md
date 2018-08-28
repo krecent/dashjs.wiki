@@ -101,20 +101,6 @@ Dashboard.Actions.openImageUploadBox = function(e){
 ```
 Note you can't use the following as function names **delete**, **update**, **create**.
 
-# Handlers
-## Organising your event handlers
-If you want to tidy up things a little bit, organise all event handlers by attaching them to DashboardJS's Handlers object.
-```js
-Dashboard.Handlers.openImageUpload = function(e){
-    // some callback here
-}
-```
-Then you can use it as shown below.
-
-```js
-Dashboard.Actions.openImageUploadBox = Handlers.openImageUpload;
-```
-
 ***
 
 # Resources
