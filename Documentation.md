@@ -66,40 +66,35 @@ Dashboard.reload();
 
 # Events
 ## Binding Events to elements
-Use the .bind() method of the Events object if you are not using jQuery's .on() without the above methods, your events won't fire on elements within your content wrapper.
-Bind events as shown below.
-
+Use the `.bind()` method of the `Dashboard.events` object if you are not using jQuery's `.on()`, without these methods, your events won't fire on elements within your **contents wrapper**. Bind events as shown below.
 ```js
-Dashboard.Events.bind('click', '.side-nav', '.nav-item.view-btn', function(e) {
-    $(this).addClass('active').siblings().removeClass('active');
+Dashboard.events.bind(event, parentSelector, elementSelector, function(e) {
+    this.classList.add('active');
 
-    // click is any event
-    // .side-nav  The parent node, the event is bound to this element but can't trigger 
-    // .nav-item.view-btn  The child element that should actually fire the event
-    // funtion(e){}  The callback
+    /**
+     * The user has been authenticated.
+     *
+     * @param  string  event  Event to bind eg. 'click'
+     * @param  string  parentSelector  Parent guaranteed present immediately after DOMContentLoaded eg. '#contents'
+     * @param  string  elementSelector  Child element to bind the event to eg. '.modal-trigger'
+    */
 });
 ```
-
-**Syntax**
-```js
-Dashboard.Events.bind(event, parentSelector, selector, handler);
-```
-Note that you can access the event.currentTarget via 'this' reference.
+Note that you can access the event.currentTarget via the `this` reference.
 
 ## Via data-action HTML attribute
-You can bind click events to elements easily with the **data-action** attribute. This method is simpler in that you only need to define a **data-action** attribute on your button or link, pass a function to execute and then define the function in your script.
+You can bind click events to elements easily with the **data-action** attribute. You just need to define a `data-action` html attribute on the elements you'd like to bind the event to, set it to a function to execute and then define the function in your script.
 
 ```html
 <button id="click-me" data-action="openImageUploadBox"></button>
 ```
-In your script define openImageUploadBox via dashboard.js's Actions object
+In your script define `openImageUploadBox` via the `Dashboard.actions` object
 
 ```js
-Dashboard.Actions.openImageUploadBox = function(e){
-    // This function will be called when you click on button#click-me, that's it
+Dashboard.actions.openImageUploadBox = function(e){
+    // This function will be called when you click on button#click-me, that's it!
 }
 ```
-Note you can't use the following as function names **delete**, **update**, **create**.
 
 ***
 
