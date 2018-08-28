@@ -1,1 +1,15 @@
-dcd
+## Creating Resources
+To create a resource or initiate an AJAX request which creates a resource on the server, you need to call the `Dashboard.resources.create()` method. To use this feature define the selector for your active forms via `Dashboard.config.activeForm` config
+
+```js
+Dashboard.config.activeForm = '.modal.open form';
+```
+Then call `Dashboard.resources.create()`
+
+```js
+Dashboard.resources.create(null, function(response){
+    // Do something with the response 
+    Dashboard.notify(response.message);
+});
+```
+DashboardJS will look for the active form, serialize all **input**, **select** and **textarea** elements with a `name` attribute and initiate a POST AJAX request to the `action` of the active form or the **url** passed as the first argument to `Dashboard.resources.create()`.
