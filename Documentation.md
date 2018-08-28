@@ -37,15 +37,15 @@ Dashboard.getView.extend = function(xhr) {
     //and you can bind events to xhr here
 }
 ```
-Note that if you define a .onreadystatechange handler within the Dashboard.getView.extend() closure, you would have to manually call
+Note that if you define a `.onreadystatechange` handler within the Dashboard.getView.extend(), you would have to manually call
 ```js
 Dashboard.viewReadyStateChange(xhr);
 ```
 after your definition within your closure else you will overide the default behavior of Dashboard.getView() and your views will not show. 
-If you simply want to execute some callback or function after dashboard.js is done fetching views, do so using .afterView property of the Global object.
+If you simply want to execute some callback after DashboardJS is done fetching views, do so using `Dashboard.getView.then` property of `Dashboard.getView`.
 ```js
 Dashboard.getView.then = function() {
-    //Initialize an input element or something else
+    // You might want to put your initializations here eg. Modal initialization
 };
 ```
 
