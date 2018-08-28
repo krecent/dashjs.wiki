@@ -24,11 +24,11 @@ div#content
 Note that this wrapper's content will be completely replaced with the contents of fetched views, by default dashboard.js will attempt to set the view wrapper to div#content, however you can set it to anything in your js.
 eg.
 ```js
-Dashboard.Global.content = 'selector';
+Dashboard.config.content = '#content';
 ```
 Note that, you have to set the width and height of your 'content wrapper' to an appropriate size.
 
-## Extending getView
+## Extending Dashboard.getView()
 Care must be taken while using this feature else you will overide the normal behavior of .getView().
 In the process of fetching and showing views, you might want to do something else like show a message or a progress bar. To do that, just extend the .getView() method of the Dashboard object.
 
