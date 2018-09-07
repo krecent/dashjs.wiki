@@ -4,7 +4,25 @@ To create a resource or initiate an AJAX request which creates a resource on the
 ```js
 Dashboard.config.activeForm = '.modal.open form';
 ```
-Then call `Dashboard.resources.create()`
+**Syntax**
+```js
+Dashboard.resources.create(uri, data, function callback([response]){
+    // Do something with the response 
+    Dashboard.notify(response.message);
+});
+```
+**Parameters**
+
+`uri`  
+* The resource uri/url to send request to
+
+`data`  
+* The data to include in request payload should be FormData
+
+`callback`  
+* Callback to execute on request success  
+`response`  
+The response of the ajax request
 
 ```js
 Dashboard.resources.create(null, function(response){
