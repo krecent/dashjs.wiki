@@ -1,4 +1,14 @@
 ## Creating Resources
+The easiest way to create a resource is through `Dashboard.submit` and `Dashboard.resources.create` functions
+```js
+D.submit('create-user-form', (e, formdata) => {
+    // Create a resource, 
+    D.resources.create(null, formdata, function (response) {
+        // do something with reponse
+    });
+}, ['username']);
+```
+
 To create a resource or initiate an AJAX request which creates a resource on the server, you need to call the `Dashboard.resources.create()` method. To use this feature define the selector for your active forms via `Dashboard.config.activeForm` config
 
 ```js
