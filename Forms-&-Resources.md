@@ -9,14 +9,18 @@ D.submit(formId, callback(e, formdata) => {
 ```
 
 **Parameters**
+
 `formId`
-* The id of the form to bind onsubmit event to
+  
+  The id of the form to bind onsubmit event to
 
-e
-* The submit event object
+`callback`
 
-formdata
-* A FormData object of all input elements found in the form
+  Submit event callback
+
+`formdata`
+
+  A FormData object of all input elements found in the form
 
 ***
 
