@@ -31,22 +31,14 @@ Dashboard.config.content = 'div.contents'
 Note that this wrapper's content will be completely replaced with the contents from fetched views.
 
 ## Extending Dashboard.getView
-In the process of fetching and showing views, you might want to do something like show a message or a progress bar. To do that, extend `Dashboard.getView` as shown below.
+In the process of fetching and showing views, you might want to do something like show a message or a progress bar. To do that, extend `Dashboard.getView` as shown below. **Note**: Do this before calling `Dashboard.init()`;
 
 ```js
 Dashboard.getView.progress = function(xhr) {
     //You have access the xhr object here
 }
 ```
-Note that if you define a `.onreadystatechange` handler within `Dashboard.getView.progress`, you would have to manually call `Dashboard.viewReadyStateChange`
-```js
-Dashboard.getView.progress = function(xhr) {
-    xhr.onreadystatechange = function () {
-        // xhr state change stuff
-    }
-    Dashboard.viewReadyStateChange(xhr);
-}
-```
+
 
 If you simply want to execute some callback after DashboardJS is done fetching views, define a callback via `Dashboard.getView.then` as shown below.
 ```js
