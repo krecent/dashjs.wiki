@@ -3,7 +3,7 @@ The easiest way to create a resource is through the `Dashboard.submit` and `Dash
 
 **Syntax**
 ```js
-D.submit(formId, callback(e, formdata) => {
+D.submit(formId, callback(e, formdata, action) => {
     // Create a resource here
 }, [inputArr]);
 ```
@@ -59,10 +59,16 @@ DashboardJS will look for the active form, serialize all **input**, **select** a
 
 Now combined, you can 
 ```js
-D.submit('create-user-form', (e, formdata) => {
+D.submit('create-user-form', (e, formdata, action) => {
     // Create a resource, 
-    D.resources.create(null, formdata, function (response) {
-        // do something with reponse
+    D.resources.create(action, formdata, function (response) {
+        // do something with response
     });
 }, ['username']);
+```
+
+## Active Form  
+You can get the currently active form if you've already defined the class for active forms via `Dashboard.config.activeForm`
+```js
+Dashboard.getActiveForm();
 ```
