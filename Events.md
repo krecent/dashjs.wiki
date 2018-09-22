@@ -29,6 +29,17 @@ Dashboard.actions.openImageUploadBox = function(e){
 }
 ```
 
+## Binding data
+You can bind data stored in the DOM to other placeholders or even form elements easily with `Dashboard.bindMany`, to set up a relationship, use the HTML attribute `data-name` using the same value for corresponding placeholders.
+
+**Syntax**  
+```js
+Dashboard.bindMany(bindFrom, placeholderElement);
+```
+
+**Parameters**  
+`bindFrom`
+
 ***
 
 # Utilities
