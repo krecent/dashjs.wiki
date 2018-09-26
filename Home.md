@@ -1,9 +1,9 @@
 # Config & Initialization
 
-boolean `autoReload`  
+`boolean autoReload`  
 When set to true reloads the dashboard content after a successful return of `Dashboard.resources.create`  
 
-string `content`  
+`string content`  
 The selector for the dashboard content wrapper  
 
 After setting your configuration you need to boot DashboardJS by initializing as below
@@ -43,7 +43,8 @@ Dashboard.getView.progress = function(xhr) {
 If you simply want to execute some callback after DashboardJS is done fetching views, define a callback via `Dashboard.getView.then` as shown below.
 ```js
 Dashboard.getView.then = function(wrapper, content) {
-    // Some initializations here
+    var xhr = this;
+    // Initializations here
 };
 ```
 
