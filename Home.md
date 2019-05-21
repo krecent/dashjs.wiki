@@ -1,4 +1,4 @@
-**Overview**
+### Overview  
 Welcome to the DashJS documentation, let's get started.
 DashJS has been designed to make building dashboard based applications easy, however it could be used in building all kinds of web apps, you can use any component/feature you want. See links below.
 
