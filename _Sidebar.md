@@ -1,5 +1,5 @@
 # Basics
- [Overview]()  
+ [Overview](/)  
 
  [Configuration](Configuration)  
 
