@@ -1,31 +1,46 @@
 # Config & Initialization
-`boolean autoReload=false`  
-When set to true reloads the dashboard content after a successful return of `Dash.resources.create`  
+```js
+{
+    // When set to true reloads the dashboard content after a successful return of `Dash.resources.create`
+    // {boolean}
+     autoReload:false,
 
-`string content='#content'`    
-CSS selector for the dashboard content wrapper  
+    // CSS selector for the dashboard content wrapper
+    // {string} 
+    content:'#content',
 
-`string activeForm=null`  
-CSS selector of active form i.e the general CSS selector of a form that is currently being edited  
+    // CSS selector of active form i.e the general CSS selector of a form that is currently being edited
+    // {string} 
+    activeForm:null,
 
-`string baseResourceURL=null`  
-Base API endpoint e.g. https://your-app.com/api/v1  
+    // Base API endpoint e.g. https://your-app.com/api/v1
+    // {string} 
+    baseResourceURL:null,
 
-`object requestHeaders={}`  
-Default headers to be passed with every request/API call  
+    // Default headers to be passed with every request/API call
+    // {object} 
+    requestHeaders:{},
 
-`boolean triggerInitialViewFetch=false`  
-This when set to true will trigger a click on the first item in your view anchor NodeList i.e. the first link in your app menu  
+    // This when set to true will trigger a click on the first item in your view anchor...
+    // NodeList i.e. the first link in your app menu
+    // {boolean} 
+    triggerInitialViewFetch:false,
 
-`string viewSelector='.view-anchor'`  
-General CSS selector for your view anchors / app menu  
+    // General CSS selector for your view anchors / app menu
+    // {string} 
+    viewSelector:'.view-anchor',
 
-`string reloadSelector='.reload'`  
-CSS selector for reload button i.e. button to reload your dashboard/app content only leaving menu and other static components intact.
+    // CSS selector for reload button i.e. button to reload your dashboard/app content...
+    // only leaving menu and other static components intact.
+    // {string} 
+    reloadSelector:'.reload',
 
-`boolean tempOffAutoReload=false`  
-Temporarily turns off automatic dashboard reload after a successful resource ajax request, sets to false after request.  
-
+    // Temporarily turns off automatic dashboard reload after a successful resource ajax request
+    // sets to false after request.
+    // {boolean} 
+    tempOffAutoReload:false,
+}
+```
 ***
 
 To configure your application, initialize DashJS passing configuration options as an object
