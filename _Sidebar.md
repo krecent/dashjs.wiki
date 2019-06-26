@@ -1,10 +1,9 @@
-# Basics
- [Overview](/)  
+## Basics
+* [Overview](/)  
+* [Configuration](Configuration)  
 
- [Configuration](Configuration)  
+## Views
+* [Fetching Views](Views)  
 
-# Views
- [Fetching Views](Views)  
-
-# Errors
- [Handling Exceptions](Exceptions)
+## Errors
+* [Handling Exceptions](Exceptions)
