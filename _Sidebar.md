@@ -1,9 +1,9 @@
 ## Basics
-* [Overview](/)  
+* [Overview](Home)  
 * [Configuration](Configuration)  
 
 ## Views
 * [Fetching Views](Views)  
 
 ## Errors
-* [Handling Exceptions](Exceptions)
+* [Handling Errors](Exceptions)
