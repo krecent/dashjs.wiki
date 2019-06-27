@@ -1,8 +1,8 @@
 ## Creating requests
-You can initiate an AJAX request easily by using the `Dash.request` method  
+You can initiate an AJAX request easily by using the `Dash.request()` method  
 **Syntax**
 ```js
-Dash.request(url, data, success, method[, viewRequest]);
+Dash.request(url, data, success [, configuration]);
 ```
 
 **Parameters**  
@@ -13,13 +13,22 @@ Dash.request(url, data, success, method[, viewRequest]);
 * A body of data to be sent in the XHR request, preferably FormData  
 
 `success: Function`
-* A callback function to run after AJAX return  
+* A callback function to run after AJAX return   
 
-`method: string`
-* The HTTP request method to use, such as "GET", "POST", "PUT", "DELETE", etc. Ignored for non-HTTP(S) URLs  
-
-`viewRequest: Boolean`
-* Is the request supposed to fetch a view/html
+`configuration: Object`
+* Configuation object containing options for making requests. These are the available options when configuring requests.
+```js
+{
+    // {String} The HTTP request method to use, such as "GET", "POST", "PUT", "DELETE", etc.
+    method: 'GET',
+    // {Boolean} Is the request fetching a view/html
+    isViewRequest: false,
+    // {Object} Headers to add to request
+    headers: {},
+    // {Function} Callback to handle errors
+    error: null,
+}
+```
 
 **Example**
 ```js
@@ -36,9 +45,9 @@ var success = function(response){
 Dash.request('https://app.com/api/v1/users', data, success, 'GET');
 
 ```
-## Shortcut methods
+### Shortcut methods
 You can use shortcut methods to create `get` and `post` requests.  
-**.get() syntax**
+**.get()**
 ```js
 Dash.get(url, data, success);
 ```
