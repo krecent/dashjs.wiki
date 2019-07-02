@@ -1,11 +1,11 @@
 ## Creating Resources
-The easiest way to create a resource is through the `Dash.submit` method and `Dash.resource` helper. Let's look at `Dash.submit`.
+The easiest way to create a resource is through the `Dash.submit()` method and `Dash.resource()` helper. Let's look at `Dash.submit()`.
 
 **Syntax**
 ```js
 Dash.submit(formId, callback(e, formdata, action) => {
     // Create a resource here
-}, [inputArr]);
+}, inputArr);
 ```
 
 **Parameters**  
@@ -19,9 +19,12 @@ Dash.submit(formId, callback(e, formdata, action) => {
 * A FormData object of all input elements with `name` attributes found in the form
 
 `action`
-* The value of the action attribute of the form element
+* The value of the action attribute of the form element 
 
-The easiest way to initiate an AJAX request to create a resource on the server is via the `Dash.resource` **helper**. Using the helper requires you to set a base URL for resources via `Dash.config.baseResourceURL` as shown below.
+`inputArr: Array`  
+* Array of the *names of required input fields  
+
+The easiest way to initiate an AJAX request to create a resource on the server is via the `Dash.resource()` **helper**. Using the helper requires you to set a base URL for resources via `Dash.config.baseResourceURL` as shown below.
 ```js
 Dash.init({
     baseResourceURL: 'https://site.com/api/v1',
@@ -34,7 +37,7 @@ Dash.config.baseResourceURL = 'https://site.com/api/v1';
 
 **Syntax**
 ```js
-Dash.resource(resource).create(formdata, callback);
+Dash.resource(resource).create(formdata, callback[, config]);
 ```
 **Paramters**  
 `resource: string`
@@ -44,7 +47,10 @@ Dash.resource(resource).create(formdata, callback);
 * Form data to send as request payload  
 
 `callback: Function`
-* Callback function to execute after ajax call return
+* Callback function to execute after ajax call return  
+
+`Object: config`  
+* Configuation object containing options for making requests  
 
 **Example**
 ```js
@@ -61,17 +67,21 @@ Also you can create a resource or initiate an AJAX request which creates a resou
 
 **Syntax**
 ```js
-Dash.resources.create(url, data, callback);
+Dash.resources.create(url, data, callback[, config]);
 ```
 **Parameters**  
 `url: string`  
 * The resource url to send request to
 
 `data: FormData`  
-* The data to include in request payload should be FormData
+* The data to include in request payload should be FormData  
 
 `callback: Function`  
 * Callback to execute on request success  
+
+`Object: config`  
+* Configuation object containing options for making requests  
+
 `response: mixed`  
 The response of the ajax request  
 
@@ -89,7 +99,7 @@ DashJS provides a simple API for initiating resource deleting requests via the `
 
 **Syntax**
 ```js    
-Dash.resource(resourceName).delete(id[, callback][, data]);
+Dash.resource(resourceName).delete(id[, callback][, data][, config]);
 ```
 
 **Parameters**  
@@ -105,6 +115,9 @@ Dash.resource(resourceName).delete(id[, callback][, data]);
 `data`  
 * Data to add to request payload  
 
+`action`
+* The value of the action attribute of the form element 
+
 **Example**  
 ```js
 Dash.resource('members').delete(2, function(response){
@@ -112,3 +125,5 @@ Dash.resource('members').delete(2, function(response){
     // Request returned
 });
 ```
+## Updating Resources
+The easiest method is to use `Dash.resource()` helper.
