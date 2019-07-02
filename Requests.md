@@ -16,7 +16,10 @@ Dash.request(url, data, success [, configuration]);
 * A callback function to run after AJAX return   
 
 `configuration: Object`
-* Configuation object containing options for making requests. These are the available options when configuring requests.
+* Configuation object containing options for making requests    
+
+### Request configuration
+These are the available options when configuring requests
 ```js
 {
     // {String} The HTTP request method to use, such as "GET", "POST", "PUT", "DELETE", etc. Ignored for non-HTTP(S) URLs
@@ -46,14 +49,23 @@ var success = function(response){
     console.log(response)
 };
 
-Dash.request('https://app.com/api/v1/users', data, success, 'GET');
+Dash.request('https://app.com/api/v1/users', data, success, {
+    method: 'get',
+    error: function(){
+        console.log("Couldn't make request");
+    }
+});
 
 ```
 ### Shortcut methods
-You can use shortcut methods to create `get` and `post` requests.  
-**.get()**
+You can use the following shortcut methods to create `get` and `post` requests.  
+`Dash.get()`  
+`Dash.post()`  
+
+**Syntax**  
 ```js
-Dash.get(url, data, success);
+Dash.get(url, data, success, config);
+Dash.post(url, data, success, config);
 ```
 **Parameters**  
 `url: string`
@@ -64,3 +76,6 @@ Dash.get(url, data, success);
 
 `success: Function`
 * A callback function to run after AJAX return   
+
+`configuration: Object`
+* Configuation object containing options for making requests 
