@@ -19,14 +19,18 @@ Dash.request(url, data, success [, configuration]);
 * Configuation object containing options for making requests. These are the available options when configuring requests.
 ```js
 {
-    // {String} The HTTP request method to use, such as "GET", "POST", "PUT", "DELETE", etc.
-    method: 'GET',
+    // {String} The HTTP request method to use, such as "GET", "POST", "PUT", "DELETE", etc. Ignored for non-HTTP(S) URLs
+    method: 'POST',
     // {Boolean} Is the request fetching a view/html
     isViewRequest: false,
-    // {Object} Headers to add to request
+    // {Array} Headers to add to request
     headers: {},
     // {Function} Callback to handle errors
     error: null,
+    // {Boolean} Send PATCH requests as POST
+    usePost: false,
+    // {Boolean} Sets tempOffAutoReload to true
+    tempOffAutoReload: false
 }
 ```
 
