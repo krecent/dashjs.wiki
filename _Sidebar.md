@@ -12,5 +12,9 @@
 ## Requests
 * [Creating Request](Requests#creating-requests)  
 
+## Resources
+* [Creating Resources](Resources#creating-resources)
+* [Deleting Resources](Resources#deleting-resources)
+
 ## Errors
 * [Handling Errors](Exceptions)
