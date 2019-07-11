@@ -99,7 +99,7 @@ DashJS provides a simple API for initiating resource deleting requests via the `
 
 **Syntax**
 ```js    
-Dash.resource(resourceName).delete(id[, callback][, data][, config]);
+Dash.resource(resourceName).delete(id[, callback][, config]);
 ```
 
 **Parameters**  
@@ -112,11 +112,8 @@ Dash.resource(resourceName).delete(id[, callback][, data][, config]);
 `callback`  
 * Function to call after ajax request return  
 
-`data`  
-* Data to add to request payload  
-
-`action`
-* The value of the action attribute of the form element 
+`config`
+* Configuation object containing options for making the request 
 
 **Example**  
 ```js
