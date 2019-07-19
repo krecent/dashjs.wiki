@@ -27,21 +27,24 @@ Dash.bind('click', 'body', '#content .users li', function(e) {
 Note that you can access the actual e.currentTarget via the `this` reference.
 
 ## Via data-action HTML attribute
-You can bind click events to elements easily with the **data-action** attribute. You just need to define a `data-action` html attribute on the elements you'd like to bind the event to, set it to a function to execute and then define the function in your script.
+You can bind click events to elements easily with the **data-action** attribute. Add a `data-action` html attribute to the elements you'd like to bind the event to, set its value to a function name and then define the function in your script as shown below.  
 
+
+**HTML Content**
 ```html
 <button id="click-me" data-action="openImageUploadBox"></button>
 ```
-In your script define `openImageUploadBox` via the `Dashboard.actions` object
+In your script define `openImageUploadBox` via the `Dash.actions` object
 
 ```js
-Dashboard.actions.openImageUploadBox = function(e){
+Dash.actions.openImageUploadBox = function(e){
     // This function will be called when you click on button#click-me, that's it!
 }
 ```
+This method comes in handy for 
 
 ## Binding data
-You can bind data stored in the DOM to placeholder elements easily with `Dashboard.bindData`, to set up a relationship, use the HTML attribute `data-name` passing the same value for corresponding placeholders.
+You can bind data stored in the DOM to placeholder elements easily with `Dash.bindData`, to set up a relationship, use the HTML attribute `data-name` passing the same value for corresponding placeholders.
 
 **Syntax**  
 ```js
@@ -77,10 +80,10 @@ HTML content
 </div>
 ```
 
-Javascript content
+**Javascript content**
 ```js
 Dash.bind('click', 'body', '#dropdown li', function(e) {
-    Dashboard.bindData(this, document.querySelector('#view-notes'));
+    Dash.bindData(this, document.querySelector('#view-notes'));
 });
 ```
 Notice the `data-name` attribute in the HTML above, your HTML structure doesn't matter, neither does the type of element used. This is very useful when you have a list of items with lots of embedded data and want to expand that data in a viewer/modal or even pre-fill a form with that data for editing
