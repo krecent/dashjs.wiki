@@ -34,7 +34,7 @@ Below are the available options and their default values for configuring Dash.
     // {Boolean}  Enable history manipulation feature
     history: false,
 
-    // {String}  Application URL
+    // {String}  Application home URL eg. https://your-app.com/dashboard || https://your-app.com/home
     appURL: window.location.href
 }
 ```
