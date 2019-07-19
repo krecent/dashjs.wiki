@@ -2,10 +2,10 @@
 Below are the available options and their default values for configuring Dash.
 ```js
 {
-    // {Boolean} When set to true reloads the dashboard content after a successful return of `Dash.resources.create`
+    // {Boolean} When set to true reloads the app content after a successful return of `Dash.resources.create`
     autoReload: false,
 
-    // {String} CSS selector for the dashboard content wrapper
+    // {String} CSS selector for the app content wrapper
     content: '#content',
 
     // {String} CSS selector of active form i.e A selector that will match the form that is currently being edited
@@ -27,7 +27,7 @@ Below are the available options and their default values for configuring Dash.
     // only leaving menu and other static components intact.
     reloadSelector: '.reload',
 
-    // {Boolean} Temporarily turns off automatic dashboard reload after a successful resource ajax request
+    // {Boolean} Temporarily turns off automatic app reload after a successful resource ajax request
     // sets to false after request.
     tempOffAutoReload: false,
 
