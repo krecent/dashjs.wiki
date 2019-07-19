@@ -59,19 +59,34 @@ Dash.getView.then = function(view, response, contentWrapper) {
 There are two ways to manually fetch views, first is by index, pass the _index of view anchor element_ to `Dash.getView()`, note that index is 0 based and is according to your html structure.  
 **HTML**
 ```html
-<li class="view-anchor" data-name="books" data-href="dashboard/view/books">Books</li>
+<li class="view-anchor" data-name="books" data-href="dashboard/books">Books</li>
 <!-- index 0 -->
-<li class="view-anchor" data-name="books" data-href="dashboard/view/users">Users</li>
+<li class="view-anchor" data-name="users" data-href="dashboard/users">Users</li>
 <!-- index 1 -->
+<li class="view-anchor" data-name="authors" data-href="dashboard/authors">Authors</li>
+<!-- index 2 -->
 ```
-**Javascript**  
+**By index**  
 ```js
 Dash.getView(1);
-```  
+```    
+
+**By view name**  
+You can fetch views by view name as shown below
+```js
+Dash.getView('authors');
+```
+
+**By URL**  
 Second is by URL, pass the URL of the view to be fetched to `Dash.getView()`  
 ```js
 Dash.getView('/dashboard/views/songs');
 ```  
+
+**Syntaxt**
+```js
+Dash.getView(url [, config]);
+```
 ## Reloading views manually
 You can reload your views manually by calling `Dash.reloadContent()`. Note that this doesn't reload the entire application, just the content within the content wrapper will be reloaded.
 ```js
