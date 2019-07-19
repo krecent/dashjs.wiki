@@ -1,4 +1,4 @@
-# Config & Initialization
+## Config & Initialization
 Below are the available options and their default values for configuring Dash.
 ```js
 {
