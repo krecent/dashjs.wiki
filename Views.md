@@ -83,9 +83,26 @@ Second is by URL, pass the URL of the view to be fetched to `Dash.getView()`
 Dash.getView('/dashboard/views/songs');
 ```  
 
+***
+
 **Syntaxt**
 ```js
 Dash.getView(url [, config]);
+```
+
+**Config**
+Config options with their default values
+```js
+{
+    // {Mixed} Form data to pass as request body
+    data: {},
+    // {Function} Callback to execute on successful request
+    success: null,
+    // {Boolean} Run default Dash.getView.then callback if defined
+    defaultCallback: true,
+    // {HTMLElement} The container element within which HTML is rendered
+    container: HTMLElement that matches Dash.config.content i.e. the default content wrapper
+}
 ```
 ## Reloading views manually
 You can reload your views manually by calling `Dash.reloadContent()`. Note that this doesn't reload the entire application, just the content within the content wrapper will be reloaded.
