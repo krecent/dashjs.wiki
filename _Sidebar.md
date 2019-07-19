@@ -4,7 +4,7 @@
 
 ## Views
 * [Fetching Views](Views)  
-* [Chaning history](https://github.com/krecent/dashjs/wiki/Views#manipulating-browser-history)
+* [Changing history](https://github.com/krecent/dashjs/wiki/Views#manipulating-browser-history)
 
 ## Events
 * [Binding Events](Events#binding-events)  
