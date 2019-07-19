@@ -56,31 +56,32 @@ Dash.getView.then = function(view, response, contentWrapper) {
 *  The content wrapper DOM element  
 
 ## Manually fetching views
-There are two ways to manually fetch views, first is by index, pass the _index of view anchor element_ to `Dash.getView()`, note that index is 0 based and is according to your html structure.  
+There are three ways to manually fetch views, first is by index, pass the _index_ of the anchor element to `Dash.getView()`, note that index is 0 based and is according to your html structure.  
 **HTML**
 ```html
-<li class="view-anchor" data-name="books" data-href="dashboard/books">Books</li>
 <!-- index 0 -->
-<li class="view-anchor" data-name="users" data-href="dashboard/users">Users</li>
+<li class="view-anchor" data-name="books" data-href="dashboard/books">Books</li>
 <!-- index 1 -->
-<li class="view-anchor" data-name="authors" data-href="dashboard/authors">Authors</li>
+<li class="view-anchor" data-name="users" data-href="dashboard/users">Users</li>
 <!-- index 2 -->
+<li class="view-anchor" data-name="authors" data-href="dashboard/authors">Authors</li>
+
 ```
-**By index**  
+**By Index**  
 ```js
 Dash.getView(1);
 ```    
 
-**By view name**  
+**By View name**  
 You can fetch views by view name as shown below
 ```js
 Dash.getView('authors');
 ```
 
 **By URL**  
-Second is by URL, pass the URL of the view to be fetched to `Dash.getView()`  
+Third is by URL, pass the URL of the view to be fetched to `Dash.getView()`  
 ```js
-Dash.getView('/dashboard/views/songs');
+Dash.getView('/dashboard/songs');
 ```  
 
 ***
