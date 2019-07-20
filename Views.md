@@ -1,6 +1,6 @@
 ## Loading views (Dynamic)
 To fetch views or pages from your server and add to your app, add class `view-anchor` to your view anchors via the HTML `class` attribute. Add a `data-href` attribute to the anchors (_any other element will work_) setting to the absolute path to the views.  
-You **have to** add a `data-name` attribute which is just the name of the page/view to be fetched.  
+You **have to** add a `data-name` attribute which is just the unique name of the page/view to be fetched.  
 
 _Note_: It **doesn't** matter the HTML structure you use.  
 
