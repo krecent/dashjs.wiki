@@ -27,7 +27,7 @@ Dash.config.viewSelector = '.side-panel ul.nav li';
 You need to tell DashJS which **wrapper element** in your html should contain fetched views. By default `#content` will work gracefully without any config. You can use any other element, just set the config as shown below.  
 **HTML**
 ```html
-div id="content">
+<div id="content-wrap">
     <!-- View content goes here -->
 </div>
 ```
@@ -35,12 +35,12 @@ div id="content">
 **Javascript**
 ```js
 Dash.init({
-    content: 'div.contents',
+    content: 'div.content-wrap',
 });
 
 // OR
 
-Dash.config.content = 'div.contents';
+Dash.config.content = 'div.content-wrap';
 ```
 Note that this wrapper's content will be **completely** replaced with the contents from fetched views.
 
