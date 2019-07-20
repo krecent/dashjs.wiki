@@ -145,5 +145,5 @@ Dash.init({
 Dash.config.history = true;
 ```
 **URL format**
-DashJS will append the view name (the `data-name` attribute) to the `appURL` _which can be set via Dash.config.appURL_ or to the current URL in the address bar.
+DashJS will append the view name (the `data-name` attribute) to the `appURL` _which can be set via Dash.config.appURL_ or to the current URL in the address bar.  
 Suppose your app URL is `https://your-app.com/dashboard`, when a user clicks on for example the _authors_ view anchor, the address bar will change to display `https://your-app.com/dashboard/authors` but won't cause the browser to load the new URL.
