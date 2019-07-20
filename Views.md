@@ -12,7 +12,7 @@ _Note_: It **doesn't** matter the HTML structure you use.
     </ul>
 </nav>
 ```
-You can also use **any** class other than `view-anchor` or even any selector to define your view anchors. To do this set the viewSelector config in your script.
+You can use **any** class other than `view-anchor` or even any selector to define your view anchors. To do this set the viewSelector config in your script.
 
 ```js
 Dash.init({
