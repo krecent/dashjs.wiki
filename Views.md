@@ -133,7 +133,7 @@ Dash.reloadContent();
 
 ## Manipulating browser history
 DashJS allows you to change the user's history effectively changing the URL in the address bar, a vital feature for async apps.  
-While implementing the **Dynamic** method of loading views, DashJS seamlessly handles manipulating history and registers a callback which when invoked fetches the appropriate view when the user navigates to a page URL. All you need to do is set the right config as shown below.
+While implementing the **Dynamic** method of loading views, DashJS seamlessly handles manipulating history and registers a callback which when invoked fetches the appropriate view when the user navigates to a page URL using the ← and → icons in the browser. All you need to do is set the right config as shown below.
 
 ```js
 Dash.init({
