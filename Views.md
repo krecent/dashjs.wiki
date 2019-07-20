@@ -5,7 +5,7 @@ You **have to** add a `data-name` attribute which is just the unique name of the
 _Note_: It **doesn't** matter the HTML structure you use.  
 
 ```html
-<nav>
+<nav class="side-nav">
     <ul>
         <li class="view-anchor" data-name="books" data-href="dashboard/books">Books</li>
         <li class="view-anchor" data-name="users" data-href="dashboard/users">Users</li>
