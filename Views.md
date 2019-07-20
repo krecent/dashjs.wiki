@@ -1,5 +1,9 @@
 ## Loading views (Dynamic)
-To fetch views or pages from your server and add to your app, add class `view-anchor` to your view anchors via the HTML `class` attribute. Add a `data-href` attribute to the anchors (_any other element will work_) setting to the absolute path to the views. You can optionally add a `data-name` attribute which will be useful when trying to access which view has been fetched inside the `Dash.getView.then` handler.
+To fetch views or pages from your server and add to your app, add class `view-anchor` to your view anchors via the HTML `class` attribute. Add a `data-href` attribute to the anchors (_any other element will work_) setting to the absolute path to the views.  
+You **have to** add a `data-name` attribute which is just the name of the page/view to be fetched.  
+
+_Note_: It **doesn't** matter the HTML structure you use.  
+
 ```html
 <nav>
     <ul>
@@ -20,7 +24,15 @@ Dash.init({
 Dash.config.viewSelector = '.side-panel ul.nav li';
 ```
 ## Content
-You need to tell DashJS which **wrapper element** in your html should contain fetched views. By default `#content` will work gracefully without any config. You can use any other element, just set the config as shown below.
+You need to tell DashJS which **wrapper element** in your html should contain fetched views. By default `#content` will work gracefully without any config. You can use any other element, just set the config as shown below.  
+**HTML**
+```html
+div id="content">
+    <!-- View content goes here -->
+</div>
+```
+
+**Javascript**
 ```js
 Dash.init({
     content: 'div.contents',
