@@ -7,7 +7,7 @@ Utilities.showPhoto(input, preview)
 // Example
 Utility.showPhoto(e.target, document.getElementById('cover-img'));
 ```
-**Parameters**
+**Parameters**  
 input = An <input type="file"/>
 preview = An <img id="give-it-an-id"/>
 
@@ -19,3 +19,6 @@ Utility.showPhoto.ready = function() {
 }
 ```
 Don't forget to include a file input in your form.
+
+## Search
+This utility makes it easy to implement a real time search, it searches by a 'column' through a list of nodes.
