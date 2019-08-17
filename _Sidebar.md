@@ -19,3 +19,6 @@
 
 ## Errors
 * [Handling Errors](Exceptions)
+
+## Utilities
+* [Search](Utilities#Search)
