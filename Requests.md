@@ -28,12 +28,18 @@ These are the available options when configuring requests
     isViewRequest: false,
     // {Array} Headers to add to request
     headers: {},
+    // {Function} Callback called on progress
+    progress: null,
     // {Function} Callback to handle errors
     error: null,
+    // {Function} Callback to execute on successful request
+    success: null,
     // {Boolean} Send PATCH requests as POST
     usePost: false,
     // {Boolean} Sets tempOffAutoReload to true
-    tempOffAutoReload: false
+    tempOffAutoReload: false,
+    // {Mixed} Form data to pass as request body
+    data: {}
 }
 ```
 
