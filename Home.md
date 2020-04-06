@@ -1,6 +1,6 @@
 ### Overview  
 Welcome to the **DashJS** documentation, let's get started.  
-DashJS has been designed to make building dashboard based applications easy, however it can be used to build all kinds of web apps. See links below.
+DashJS has been designed to make building the front end of big applications easier, however it can be used to build small apps too.
 
 ### Design
 DashJS is designed for fully asynchronous apps i.e. all requests including html requests are AJAX based. All functionality is wrapped within the `Dash` object thus all calls are made via this object e.g. `Dash.bind(...)` to bind a delegated event to an element.
