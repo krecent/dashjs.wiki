@@ -1,28 +1,5 @@
 ## Creating Resources
-The easiest way to create a resource is through the `Dash.submit()` method and `Dash.resource()` helper. Let's look at `Dash.submit()`.
-
-**Syntax**
-```js
-Dash.submit(formId, callback(e, formdata, action) => {
-    // Create a resource here
-}, inputArr);
-```
-
-**Parameters**  
-`formId`
-* The id of the form to bind onsubmit event to
-
-`callback`  
-* Submit event callback
-
-`formdata`
-* A FormData object of all input elements with `name` attributes found in the form
-
-`action`
-* The value of the action attribute of the form element 
-
-`inputArr: Array`  
-* Array of the *names of required input fields  
+The easiest way to create a resource is through the `Dash.submit()` method and `Dash.resource()` helper. Let's take a look at `Dash.submit()`.
 
 The easiest way to initiate an AJAX request to create a resource on the server is via the `Dash.resource()` **helper**. Using the helper requires you to set a base URL for resources via `Dash.config.baseResourceURL` as shown below.
 ```js
