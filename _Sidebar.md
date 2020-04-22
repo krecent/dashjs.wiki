@@ -11,6 +11,7 @@
 * [Data Binding](Events#binding-data)
 
 ## Requests
+* [Forms](Forms#forms)
 * [Creating Request](Requests#creating-requests)  
 
 ## Resources
