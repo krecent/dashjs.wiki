@@ -133,7 +133,7 @@ Dash.reloadContent();
 
 ## Changing browser history
 DashJS allows you to change the user's history effectively changing the URL in the address bar, a vital feature for async apps.  
-While implementing the **Dynamic** method of loading views, DashJS seamlessly handles manipulating history and registers a callback which when invoked fetches the appropriate view when the user navigates to a page URL using the ← and → icons in the browser. All you need to do is set the right config as shown below.
+While implementing the **dynamic** method of loading views, DashJS seamlessly handles changing history and registers a callback which when invoked fetches the appropriate view when the user navigates to a page using the ← and → icons in the browser. All you need to do is set the `history` config as shown below.
 
 ```js
 Dash.init({
@@ -144,6 +144,6 @@ Dash.init({
 
 Dash.config.history = true;
 ```
-**URL format**
-DashJS will append the view name (the `data-name` attribute) to the `appURL` _which can be set via Dash.config.appURL_ or to the current URL in the address bar.  
-Suppose your app URL is `https://your-app.com/dashboard`, when a user clicks on for example the _authors_ view anchor, the address bar will change to display `https://your-app.com/dashboard/authors` but won't cause the browser to load the new URL.
+**URL Format**  
+DashJS will append the view name (the `data-name` attribute) to the app URL which can be set via `Dash.config.appURL` otherwise DashJS will use the current URL in the address bar.  
+Suppose your app URL is `https://myapp.com/app`, when a user clicks on for example the _authors_ view anchor, the address bar will change to display `https://myapp.com/app/authors`> Note that this won't cause the browser to load the new URL.
