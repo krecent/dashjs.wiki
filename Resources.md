@@ -1,7 +1,5 @@
 ## Creating Resources
-The easiest way to create a resource is through the `Dash.submit()` method and `Dash.resource()` helper. Let's take a look at `Dash.submit()`.
-
-The easiest way to initiate an AJAX request to create a resource on the server is via the `Dash.resource()` **helper**. Using the helper requires you to set a base URL for resources via `Dash.config.baseResourceURL` as shown below.
+The easiest way to send an AJAX request to create a resource is via the `Dash.resource()` helper. Using the helper requires you to set a base URL for resources via `Dash.config.baseResourceURL` as shown below.
 ```js
 Dash.init({
     baseResourceURL: 'https://site.com/api/v1',
