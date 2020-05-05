@@ -7,7 +7,7 @@ const activeForm = Dash.getActiveForm();
 ```
 
 ## Submitting a Form
-DashJS provides a simple API to handle form submission events. DashJS serializes all inputs with a `name` attribute and makes them available in the `callback` when a user submits a form. This is done via `Dash.submit()`. Note that this calls e.preventDefault() by default.
+DashJS provides a simple API to handle form submission events. DashJS serializes all inputs with a `name` attribute and makes them available in the `callback` when a user submits a form. This is done via `Dash.submit()`. Note that this calls `e.preventDefault()` by default.
 
 **Syntax**
 ```js
